@@ -1,38 +1,67 @@
 .App {
-  text-align: center;
+background-color: #0d0f15;
+min-height: 100vh;
+padding: 40px;
+color: white;
+font-family: "Segoe UI", sans-serif;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+/* Container */
+.user-container {
+max-width: 900px;
+margin: 0 auto;
+background: #13151d;
+padding: 30px;
+border-radius: 12px;
+box-shadow: 0 0 20px rgba(0,255,255,0.2);
+animation: fadeIn 0.6s ease-in-out;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+/* Title */
+.user-container h1 {
+text-align: center;
+font-size: 28px;
+color: cyan;
+margin-bottom: 20px;
+text-shadow: 0 0 10px cyan;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+/* User cards */
+.user-card {
+background: #11131a;
+padding: 20px;
+margin: 12px 0;
+border-left: 4px solid cyan;
+border-radius: 8px;
+transition: transform 0.25s, background 0.25s;
+cursor: pointer;
 }
 
-.App-link {
-  color: #61dafb;
+.user-card:hover {
+transform: translateX(8px);
+background: #161921;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* Text */
+.user-card h2 {
+margin: 0;
+color: cyan;
+font-size: 22px;
+}
+
+.user-card p {
+margin: 5px 0;
+color: #b6bcca;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+from {
+opacity: 0;
+transform: translateY(25px);
+}
+to {
+opacity: 1;
+transform: translateY(0);
+}
 }
